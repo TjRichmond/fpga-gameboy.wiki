@@ -1,5 +1,6 @@
 # Instruction Bit Categories
 1. Opcode
+1. Operand
 1. Number of Cycles
 1. Flags
 
